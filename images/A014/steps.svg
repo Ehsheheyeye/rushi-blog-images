@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="820" viewBox="0 0 960 820" role="img" aria-labelledby="title">
+<title id="title">Five steps from Accounts Center to temporary deactivation</title>
+<defs>
+  <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#fcf8ff"/><stop offset="1" stop-color="#eee7fa"/></linearGradient>
+  <marker id="arrow" viewBox="0 0 8 8" refX="6" refY="4" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0l7 4-7 4z" fill="#9269d0"/></marker>
+</defs>
+<rect width="960" height="820" rx="36" fill="url(#bg)"/>
+<rect x="2" y="2" width="956" height="816" rx="34" fill="none" stroke="#d2c2ed" stroke-width="4"/>
+<g font-family="system-ui,Arial,sans-serif">
+ <text x="60" y="76" fill="#693ca9" font-size="24" font-weight="750" letter-spacing="2">THE ACCOUNTS CENTER ROUTE</text>
+ <text x="57" y="139" fill="#2a164b" font-size="49" letter-spacing="-1" font-weight="800">Pause the right profile</text>
+ <g fill="none" stroke="#9269d0" stroke-width="5" marker-end="url(#arrow)">
+ <path d="M114 261v29"/><path d="M114 377v29"/><path d="M114 493v29"/><path d="M114 609v29"/>
+ </g>
+ <g font-weight="750" font-size="32" fill="#372352">
+  <rect x="59" y="176" width="842" height="84" rx="18" fill="#fff"/>
+  <rect x="59" y="292" width="842" height="84" rx="18" fill="#fff"/>
+  <rect x="59" y="408" width="842" height="84" rx="18" fill="#fff"/>
+  <rect x="59" y="524" width="842" height="84" rx="18" fill="#fff"/>
+  <rect x="59" y="640" width="842" height="84" rx="18" fill="#29204e"/>
+  <text x="163" y="230">Open Personal details</text>
+  <text x="163" y="346">Account ownership and control</text>
+  <text x="163" y="462">Deactivation or deletion</text>
+  <text x="163" y="578">Choose your Instagram profile</text>
+  <text x="163" y="694" fill="#fff">Select Deactivate</text>
+ </g>
+ <g fill="#ede1fd">
+ <circle cx="114" cy="218" r="27"/><circle cx="114" cy="334" r="27"/><circle cx="114" cy="450" r="27"/><circle cx="114" cy="566" r="27"/><circle cx="114" cy="682" r="27" fill="#ffd0bd"/>
+ </g>
+ <g font-size="28" font-weight="750" fill="#492484" text-anchor="middle">
+ <text x="114" y="227">1</text><text x="114" y="343">2</text><text x="114" y="459">3</text><text x="114" y="575">4</text><text x="114" y="691">5</text>
+ </g>
+ <rect x="62" y="750" width="14" height="14" rx="4" fill="#a52357"/>
+ <text x="89" y="769" font-size="28" font-weight="650" fill="#761c45">For a temporary break, leave Delete unselected.</text>
+</g>
+</svg>
