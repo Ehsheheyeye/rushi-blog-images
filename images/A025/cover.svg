@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-labelledby="title desc">
+<title id="title">Download the full road trip</title><desc id="desc">A map-style illustration with a winding route from a town to a cabin entirely inside the offline download boundary.</desc>
+<defs><linearGradient id="paper"><stop stop-color="#f5edce"/><stop offset="1" stop-color="#e4ebca"/></linearGradient><linearGradient id="hill"><stop stop-color="#b8cf9f"/><stop offset="1" stop-color="#98b9a4"/></linearGradient></defs>
+<rect width="1200" height="675" rx="28" fill="url(#paper)"/>
+<path d="M0 305Q150 220 232 260T494 321T711 252T920 196T1200 235V675H0Z" fill="url(#hill)"/>
+<path d="M690 0c42 106-56 134-47 218s139 111 129 183-94 86-70 274h124c-17-154 90-175 97-268s-100-140-107-193S905 96 879 0z" fill="#64b5bb"/>
+<path d="M727 0c34 93-50 148-37 221s132 109 119 183-101 117-79 271" fill="none" stroke="#bfebdb" stroke-width="8" opacity=".65"/>
+<g fill="none" stroke="#f8f3db" stroke-width="7" opacity=".9"><path d="M-30 520 255 562 376 481 525 451 690 500 830 516 1117 569 1220 528"/><path d="M326 675 394 576 376 481 414 347 453 172 524 128 583 21"/><path d="M0 411 167 458 376 481 532 368 623 337 779 323 998 272 1200 300"/><path d="M950 675 979 536 937 406 998 272 1091 226 1110 85"/></g>
+<g fill="#589180" opacity=".47"><path d="m459 276 32-62 32 62zm60 18 26-47 27 47zm-50 29 24-45 24 45z"/><path d="m1031 447 29-56 30 56zm51 13 28-51 28 51zm-43 39 24-43 24 43z"/><path d="m158 253 22-42 22 42zm53 18 27-50 27 50z"/></g>
+<rect x="109" y="157" width="981" height="435" rx="30" fill="#ffffff" fill-opacity=".09" stroke="#2c6260" stroke-width="5" stroke-dasharray="16 10"/>
+<rect x="121" y="42" width="642" height="98" rx="21" fill="#173e44"/><text x="157" y="105" fill="#fff7e4" font-family="sans-serif" font-weight="700" font-size="46">Download the whole drive</text>
+<text x="153" y="211" fill="#21484b" font-family="sans-serif" font-weight="700" font-size="27">OFFLINE AREA</text>
+<path d="M246 509C347 478 348 432 430 403S508 480 597 469 700 378 789 377 935 297 980 238" fill="none" stroke="#fff7df" stroke-width="19" stroke-linecap="round"/>
+<path d="M246 509C347 478 348 432 430 403S508 480 597 469 700 378 789 377 935 297 980 238" fill="none" stroke="#e65d3e" stroke-width="10" stroke-linecap="round"/>
+<g fill="#e65d3e" stroke="#fff7df" stroke-width="5"><circle cx="246" cy="509" r="15"/><circle cx="597" cy="469" r="15"/><circle cx="980" cy="238" r="15"/></g>
+<g font-family="sans-serif" font-weight="700" font-size="25" fill="#173e44"><text x="211" y="557">Town</text><text x="560" y="526">Stop</text><text x="950" y="208">Cabin</text></g>
+</svg>
