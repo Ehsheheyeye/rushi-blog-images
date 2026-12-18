@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720">
+<title>Flight route and price alert</title>
+<defs><linearGradient id="sky" x2="1" y2="1"><stop stop-color="#1e1b4b"/><stop offset="1" stop-color="#3c2a79"/></linearGradient><pattern id="grid" width="54" height="54" patternUnits="userSpaceOnUse"><path d="M54 0H0V54" fill="none" stroke="#fff" opacity=".09"/></pattern></defs>
+<rect width="1200" height="720" rx="28" fill="url(#sky)"/><rect width="1200" height="720" rx="28" fill="url(#grid)"/>
+<circle cx="966" cy="147" r="105" fill="#fca5a5"/><circle cx="993" cy="169" r="82" fill="#fb923c" opacity=".62"/>
+<path d="M0 583q92-26 192 12t207 1 215 4 224 4 362-34v150H0Z" fill="#fff" opacity=".07"/>
+<path d="M294 578C368 382 434 498 526 390S687 177 856 289s115 185 211 175" fill="none" stroke="#f9d18b" stroke-width="7" stroke-linecap="round" stroke-dasharray="14 18"/>
+<g fill="#f9a8d4"><path d="M274 540a20 20 0 1 1 40 0c0 16-20 40-20 40s-20-24-20-40"/><path d="M1046 428a21 21 0 1 1 42 0c0 17-21 40-21 40s-21-23-21-40"/></g><circle cx="294" cy="540" r="7" fill="#442374"/><circle cx="1067" cy="428" r="7" fill="#442374"/>
+<g transform="translate(580 340) rotate(-27)"><path d="M-103 11l59-8-23-49 16-2L8-3l73-9c30-4 49 8 46 14-5 10-24 15-43 16L8 21l-55 58-18 1 22-55-59-1-24 20-11 1 9-28-15-26 11-1z" fill="#e4fbfd" stroke="#9ce9f6" stroke-width="4" stroke-linejoin="round"/></g>
+<g font-family="system-ui,sans-serif"><text x="70" y="113" fill="#ffc49f" font-size="25" font-weight="700" letter-spacing="5">TRAVEL PLANNING</text><text x="70" y="198" fill="#fff8eb" font-size="64" font-weight="750">Track flight prices</text><text x="73" y="251" fill="#d9d5ff" font-size="30">Choose the alert that fits your trip.</text></g>
+<g transform="translate(74 390) rotate(-11)"><rect width="149" height="151" rx="20" fill="#ede9fe"/><path d="M0 22q0-22 22-22h105q22 0 22 22v31H0" fill="#c4b5fd"/><path d="M39 36V10m70 26V10" stroke="#272049" stroke-width="8" stroke-linecap="round"/><g fill="#494174"><circle cx="41" cy="83" r="7"/><circle cx="75" cy="83" r="7"/><circle cx="110" cy="83" r="7"/><circle cx="41" cy="116" r="7"/><circle cx="75" cy="116" r="7"/></g><circle cx="110" cy="116" r="12" fill="#f97371"/></g>
+<g transform="translate(795 507) rotate(10)"><rect width="166" height="123" rx="24" fill="#fbcf94"/><path d="M57 79h54l-8-15V51a19 19 0 1 0-38 0v13z" fill="#63364e"/><path d="M78 86a8 8 0 0 0 15 0" stroke="#63364e" stroke-width="4" fill="none"/><path d="M44 46q0-16 13-25m57 25q0-16-13-25" stroke="#a13553" stroke-width="5" fill="none" stroke-linecap="round"/></g>
+</svg>
