@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 660" width="760" height="660" role="img" aria-labelledby="dt">
+<title id="dt">Four essential folds for a wrapping paper gift bag</title>
+<defs>
+<pattern id="tape" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(44)"><rect width="10" height="10" fill="#fff0ba"/><rect width="3" height="10" fill="#d7a842"/></pattern>
+<marker id="arrow" markerWidth="10" markerHeight="10" refX="7" refY="3" orient="auto"><path d="M0 0L8 3L0 6" fill="none" stroke="#45627b" stroke-width="1.6"/></marker>
+</defs>
+<rect width="760" height="660" fill="#eaf1ee"/>
+<g fill="#fffdf5" stroke="#c4d6cb" stroke-width="2">
+ <rect x="15" y="15" width="355" height="304" rx="22"/><rect x="390" y="15" width="355" height="304" rx="22"/>
+ <rect x="15" y="340" width="355" height="305" rx="22"/><rect x="390" y="340" width="355" height="305" rx="22"/>
+</g>
+<g font-family="Arial, sans-serif" font-size="25" font-weight="700" fill="#233d46">
+ <text x="36" y="56">1. Tape the seam</text><text x="411" y="56">2. Fold the end up</text>
+ <text x="36" y="381">3. Open the fold</text><text x="411" y="381">4. Overlap and tape</text>
+</g>
+<!-- Flattened open-ended tube, overlapping side edges and the vertical seam. -->
+<path d="M105 84h173v194H105z" fill="#e9a6a1" stroke="#773649" stroke-width="3"/>
+<path d="M105 84h97v194h-97z" fill="#cb5f69"/><path d="M184 84h18v194h-18z" fill="url(#tape)" stroke="#a47a29" stroke-width="1"/>
+<path d="M105 84h173m-173 194h173" fill="none" stroke="#773649" stroke-width="3"/>
+<!-- Lower paper strip folded on one horizontal crease. -->
+<path d="M480 84h173v193H480z" fill="#e9a6a1" stroke="#773649" stroke-width="3"/>
+<path d="M481 217h171v59H481z" fill="#e4c0da" stroke="#773649" stroke-dasharray="5 5" stroke-width="2"/>
+<path d="M481 217v-53h171v53z" fill="#ba607b" stroke="#773649" stroke-width="2"/>
+<path d="M481 217h171" stroke="#773649" stroke-width="3"/>
+<path d="M567 265q-18-23-5-68" fill="none" stroke="#45627b" stroke-width="4" marker-end="url(#arrow)"/>
+<!-- Open end on face of tube. Four panels meet along the horizontal centre. -->
+<path d="M105 405h174v181H105z" fill="#eaa8a3" stroke="#773649" stroke-width="3"/>
+<path d="M105 528l49-50h76l49 50-49 50h-76z" fill="#f9d6c0" stroke="#773649" stroke-width="3"/>
+<path d="M105 528l49-50 15 50-15 50zm174 0l-49-50-15 50 15 50z" fill="#af6885" stroke="#773649" stroke-width="2"/>
+<path d="M154 478h76l-15 50h-46z" fill="#f2c37f" stroke="#773649" stroke-width="2"/>
+<path d="M169 528h46l15 50h-76z" fill="#de9365" stroke="#773649" stroke-width="2"/>
+<path d="M154 528h76" stroke="#773649" stroke-dasharray="5 5" stroke-width="2"/>
+<!-- Closed envelope, tape bridges upper and lower flap overlap. -->
+<path d="M480 405h174v181H480z" fill="#eaa8a3" stroke="#773649" stroke-width="3"/>
+<path d="M480 528l49-50h76l49 50-49 50h-76z" fill="#c36f89" stroke="#773649" stroke-width="3"/>
+<path d="M514 493h106l-22 42h-63z" fill="#f2c37f" stroke="#773649" stroke-width="2"/>
+<path d="M534 521h64l22 40H514z" fill="#de9365" stroke="#773649" stroke-width="2"/>
+<rect x="518" y="519" width="99" height="16" rx="2" fill="url(#tape)" stroke="#91652a" stroke-width="2"/>
+<g font-family="Arial, sans-serif" font-size="19" fill="#40575e">
+ <text x="37" y="301">Keep the ends open.</text><text x="412" y="301">Crease the lower strip.</text>
+ <text x="37" y="625">Press both side triangles flat.</text><text x="412" y="625">Seal across the flap join.</text>
+</g>
+</svg>
