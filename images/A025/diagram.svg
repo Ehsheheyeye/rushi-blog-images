@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="860" viewBox="0 0 1200 860" role="img" aria-labelledby="title desc">
+<title id="title">Why won’t my offline route load?</title><desc id="desc">Three checks in order: finished download, driving mode, and full route coverage. The right branch gives a fix for each no answer.</desc>
+<rect width="1200" height="860" rx="28" fill="#eae9ff"/>
+<path d="M0 696C295 620 538 805 753 705S1103 698 1200 759V860H0Z" fill="#d5d4f6"/>
+<g font-family="sans-serif"><text x="65" y="91" font-size="51" font-weight="700" fill="#242353">Offline route won’t load?</text><text x="68" y="138" font-size="27" fill="#494675">Work through these checks before setting off.</text></g>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="m0 0 10 5-10 5z" fill="#6558ae"/></marker></defs>
+<g fill="none" stroke="#6558ae" stroke-width="6" marker-end="url(#arrow)"><path d="M579 278h74"/><path d="M579 457h74"/><path d="M579 636h74"/><path d="M323 332v61"/><path d="M323 511v61"/><path d="M323 690v57"/></g>
+<g font-family="sans-serif" font-size="22" font-weight="700" fill="#5a4699"><text x="600" y="260">NO</text><text x="600" y="440">NO</text><text x="600" y="619">NO</text><text x="344" y="370">YES</text><text x="344" y="550">YES</text><text x="344" y="726">YES</text></g>
+<g stroke="#5d52a8" stroke-width="3" fill="#fff"><rect x="66" y="220" width="511" height="108" rx="17"/><rect x="66" y="399" width="511" height="108" rx="17"/><rect x="66" y="578" width="511" height="108" rx="17"/></g>
+<g fill="#ffcba7"><rect x="664" y="220" width="470" height="108" rx="17"/><rect x="664" y="399" width="470" height="108" rx="17"/><rect x="664" y="578" width="470" height="108" rx="17"/></g>
+<g font-family="sans-serif" fill="#242353" font-weight="700" font-size="31"><text x="95" y="285">Is the download listed?</text><text x="95" y="464">Are you planning to drive?</text><text x="95" y="643">Is the full route covered?</text></g>
+<g font-family="sans-serif" fill="#452f4e" font-size="27"><text x="696" y="267">Connect and finish the</text><text x="696" y="302">download in Offline maps.</text><text x="696" y="446">Save walking, bike or transit</text><text x="696" y="481">directions separately.</text><text x="696" y="625">Expand the area or download</text><text x="696" y="660">the missing leg, then retest.</text></g>
+<rect x="66" y="753" width="511" height="65" rx="17" fill="#b6e5cf"/><text x="95" y="794" font-family="sans-serif" fill="#234b48" font-weight="700" font-size="27">Test the drive with data off.</text>
+</svg>
