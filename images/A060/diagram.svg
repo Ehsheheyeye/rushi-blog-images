@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760">
+<defs><marker id="a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto"><path d="M0 0L9 4.5 0 9Z" fill="#864129"/></marker></defs>
+<rect width="1200" height="760" rx="24" fill="#fff8ef"/>
+<g font-family="Arial,sans-serif"><text x="55" y="65" font-size="36" font-weight="bold" fill="#412e37">From heading styles to clickable contents</text><text x="56" y="109" font-size="25" fill="#684d4d">Fictional school garden report</text>
+<rect x="55" y="145" width="510" height="540" rx="20" fill="#fff" stroke="#dfb79f" stroke-width="3"/><rect x="635" y="145" width="510" height="540" rx="20" fill="#fff" stroke="#a9c7bb" stroke-width="3"/>
+<rect x="55" y="145" width="510" height="64" rx="20" fill="#f8e3c5"/><rect x="635" y="145" width="510" height="64" rx="20" fill="#d7eee5"/><path d="M55 188H565V209H55Z" fill="#f8e3c5"/><path d="M635 188H1145V209H635Z" fill="#d7eee5"/>
+<g font-size="28" font-weight="bold" fill="#513c37"><text x="82" y="187">Document headings</text><text x="662" y="187" fill="#244f45">Generated contents</text></g>
+<g font-size="28" font-weight="bold" fill="#392f32"><text x="87" y="294">Introduction</text><text x="87" y="369">Project plan</text><text x="115" y="444" font-weight="normal">Materials</text><text x="115" y="519" font-weight="normal">Timeline</text><text x="87" y="594">Results</text></g>
+<g font-size="22" font-weight="bold" text-anchor="middle"><g fill="#fce4d2"><rect x="393" y="259" width="144" height="50" rx="12"/><rect x="393" y="334" width="144" height="50" rx="12"/><rect x="393" y="559" width="144" height="50" rx="12"/></g><g fill="#dcece0"><rect x="393" y="409" width="144" height="50" rx="12"/><rect x="393" y="484" width="144" height="50" rx="12"/></g><g fill="#873e26"><text x="465" y="291">Heading 1</text><text x="465" y="366">Heading 1</text><text x="465" y="591">Heading 1</text></g><g fill="#28614d"><text x="465" y="441">Heading 2</text><text x="465" y="516">Heading 2</text></g></g>
+<g font-size="28" fill="#205ca4"><text x="680" y="294">Introduction</text><text x="680" y="369">Project plan</text><text x="727" y="444">Materials</text><text x="727" y="519">Timeline</text><text x="680" y="594">Results</text><path stroke="#205ca4" stroke-width="2" d="M680 301h154m-154 75h142m-95 75h114m-114 75h105m-152 75h90"/></g>
+<path d="M692 398v133" stroke="#9bc4bd" stroke-width="4" stroke-linecap="round"/><path d="M700 437h17m-17 75h17" stroke="#9bc4bd" stroke-width="4" stroke-linecap="round"/>
+<g fill="none" stroke="#864129" stroke-width="3" marker-end="url(#a)"><path d="M565 279h66"/><path d="M565 354h66"/><path d="M565 429h66"/><path d="M565 504h66"/><path d="M565 579h66"/></g>
+<text x="600" y="726" text-anchor="middle" font-size="25" font-weight="bold" fill="#426453">Subsections appear indented beneath their parent section.</text></g>
+</svg>

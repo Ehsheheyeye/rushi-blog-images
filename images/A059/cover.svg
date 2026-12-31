@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-labelledby="t">
+<title id="t">Sales ledger to pivot summary</title>
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#0b3345"/><stop offset="1" stop-color="#176862"/></linearGradient></defs>
+<rect width="1200" height="675" fill="url(#bg)"/>
+<circle cx="1115" cy="75" r="188" fill="#f2bb6f" opacity=".1"/><circle cx="100" cy="650" r="240" fill="#80dfc6" opacity=".08"/>
+<text x="60" y="75" font-family="Arial,sans-serif" font-size="50" font-weight="bold" fill="#fff">FROM ORDERS TO INSIGHTS</text>
+<text x="62" y="117" font-family="Arial,sans-serif" font-size="28" fill="#b7eddf">Build a sales pivot table in Google Sheets</text>
+<g><rect x="68" y="175" width="484" height="420" rx="22" fill="#061e2a" opacity=".25"/><rect x="64" y="165" width="484" height="420" rx="22" fill="#fff"/><rect x="64" y="165" width="484" height="67" rx="22" fill="#d9eee7"/><rect x="64" y="210" width="484" height="22" fill="#d9eee7"/></g>
+<g font-family="Arial,sans-serif"><text x="94" y="207" font-size="31" font-weight="bold" fill="#163e3d">ORDER LEDGER</text>
+<text x="94" y="273" font-size="25" font-weight="bold" fill="#4b6467">ORDER</text><text x="227" y="273" font-size="25" font-weight="bold" fill="#4b6467">REGION</text><text x="413" y="273" font-size="25" font-weight="bold" fill="#4b6467">VALUE</text>
+<g font-size="29" fill="#193a40"><text x="97" y="326">101</text><text x="230" y="326">North</text><text x="446" y="326">120</text><text x="97" y="378">102</text><text x="230" y="378">North</text><text x="461" y="378">45</text><text x="97" y="430">103</text><text x="230" y="430">South</text><text x="461" y="430">90</text><text x="97" y="482">104</text><text x="230" y="482">South</text><text x="461" y="482">60</text></g>
+<path d="M90 287H519M90 341H519M90 393H519M90 445H519M90 497H519" stroke="#c9d9d9" stroke-width="3"/><text x="95" y="545" font-size="26" fill="#557479">+ two more sample orders</text></g>
+<path d="M568 367H653" stroke="#ffda81" stroke-width="15" stroke-linecap="round"/><path d="M626 335L659 367L626 399" fill="none" stroke="#ffda81" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"/>
+<g><rect x="688" y="175" width="452" height="420" rx="22" fill="#061e2a" opacity=".25"/><rect x="684" y="165" width="452" height="420" rx="22" fill="#e8f6ef"/><rect x="713" y="192" width="394" height="113" rx="13" fill="#258065"/></g>
+<g font-family="Arial,sans-serif"><text x="738" y="232" font-size="25" font-weight="bold" fill="#d5f7e8">TOTAL REVENUE</text><text x="738" y="283" font-size="48" font-weight="bold" fill="white">425</text><text x="716" y="356" font-size="27" font-weight="bold" fill="#16413d">North</text><text x="1064" y="356" font-size="28" font-weight="bold" text-anchor="end" fill="#16413d">245</text><rect x="716" y="373" width="345" height="30" rx="10" fill="#287fa5"/><text x="716" y="462" font-size="27" font-weight="bold" fill="#16413d">South</text><text x="1064" y="462" font-size="28" font-weight="bold" text-anchor="end" fill="#16413d">180</text><rect x="716" y="479" width="253.5" height="30" rx="10" fill="#ec8e68"/><text x="716" y="550" font-size="25" fill="#506b64">Six orders, two regions</text></g>
+</svg>

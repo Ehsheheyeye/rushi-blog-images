@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-labelledby="t">
+<title id="t">Expected regional product pivot totals</title>
+<rect width="1200" height="675" fill="#fff4dc"/>
+<path d="M0 0H1200V133H0Z" fill="#283b66"/>
+<g font-family="Arial,sans-serif" fill="#fff"><text x="54" y="58" font-size="43" font-weight="bold">CHECK YOUR PIVOT TABLE</text><text x="56" y="105" font-size="27">Rows = Region • Columns = Product • Values = SUM of Revenue</text></g>
+<rect x="61" y="166" width="1078" height="352" rx="16" fill="white" stroke="#283b66" stroke-width="3"/>
+<path d="M61 166H1139V244H61Z" fill="#446caa"/><path d="M61 436H1139V518H61Z" fill="#d8ecd9"/>
+<g fill="#fff" font-family="Arial,sans-serif" font-size="31" font-weight="bold" text-anchor="middle"><text x="176" y="215">Region</text><text x="452" y="215">Notebooks</text><text x="750" y="215">Pens</text><text x="1009" y="215">Total</text></g>
+<g stroke="#c0c9d7" stroke-width="3"><path d="M291 244V518M601 244V518M881 244V518M61 340H1139M61 436H1139"/></g>
+<g font-family="Arial,sans-serif" fill="#253b54" font-size="38" text-anchor="middle"><text x="176" y="305" font-weight="bold">North</text><text x="452" y="305">200</text><text x="750" y="305">45</text><text x="1009" y="305" font-weight="bold">245</text><text x="176" y="401" font-weight="bold">South</text><text x="452" y="401">90</text><text x="750" y="401">90</text><text x="1009" y="401" font-weight="bold">180</text><text x="176" y="488" font-weight="bold" font-size="30">Grand total</text><text x="452" y="488" font-weight="bold">290</text><text x="750" y="488" font-weight="bold">135</text></g>
+<rect x="909" y="449" width="204" height="56" rx="15" fill="#177755"/><text x="1011" y="489" fill="#fff" font-family="Arial,sans-serif" font-size="39" text-anchor="middle" font-weight="bold">425</text>
+<rect x="61" y="552" width="1078" height="82" rx="15" fill="#ffdf9d"/><g font-family="Arial,sans-serif" fill="#3f3850"><text x="88" y="588" font-size="31" font-weight="bold">Independent check:</text><text x="391" y="588" font-size="31">120 + 45 + 90 + 60 + 80 + 30 = 425</text><text x="88" y="618" font-size="24">Fictional sales amounts, not profit or a real customer dataset.</text></g>
+</svg>
