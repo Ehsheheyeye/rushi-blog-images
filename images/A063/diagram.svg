@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760">
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#65758b"/></marker></defs>
+<rect width="1200" height="760" fill="#f8fafc"/>
+<g font-family="Arial,sans-serif" fill="#24364a">
+<text x="600" y="55" text-anchor="middle" font-size="42" font-weight="700">Which part is failing?</text>
+<rect x="335" y="85" width="530" height="95" rx="22" fill="#dce9ff" stroke="#5a80b7" stroke-width="3"/><text x="600" y="126" text-anchor="middle" font-size="30" font-weight="700">Phone browses on mobile data?</text><text x="600" y="158" text-anchor="middle" font-size="23">Turn phone Wi-Fi off for this test.</text>
+<path d="M335 133H220V259" fill="none" stroke="#65758b" stroke-width="4" marker-end="url(#arrow)"/><rect x="56" y="268" width="328" height="140" rx="20" fill="#ffe9dc" stroke="#e7a77e" stroke-width="3"/>
+<text x="220" y="307" text-anchor="middle" font-size="31" font-weight="700">No</text><text x="220" y="345" text-anchor="middle" font-size="26">Check cellular signal,</text><text x="220" y="379" text-anchor="middle" font-size="26">data allowance, carrier.</text>
+<path d="M600 180V260" fill="none" stroke="#65758b" stroke-width="4" marker-end="url(#arrow)"/>
+<text x="624" y="229" font-size="26" font-weight="700" fill="#147a64">Yes</text>
+<rect x="422" y="268" width="350" height="140" rx="20" fill="#e0f8ee" stroke="#67bfa2" stroke-width="3"/>
+<text x="597" y="308" text-anchor="middle" font-size="27" font-weight="700">Can another device</text><text x="597" y="345" text-anchor="middle" font-size="27" font-weight="700">use the hotspot?</text><text x="597" y="379" font-size="23" text-anchor="middle">Try a tablet or phone.</text>
+<path d="M772 338H824" fill="none" stroke="#65758b" stroke-width="4" marker-end="url(#arrow)"/>
+<rect x="840" y="268" width="306" height="140" rx="20" fill="#fdf1cd" stroke="#d7b460" stroke-width="3"/>
+<text x="993" y="306" text-anchor="middle" font-size="30" font-weight="700">No</text><text x="993" y="346" text-anchor="middle" font-size="24">Phone hotspot settings</text><text x="993" y="379" text-anchor="middle" font-size="24">or tethering permission.</text>
+<path d="M597 408V474H225V514M597 474H976V514M597 474V514" fill="none" stroke="#65758b" stroke-width="4" marker-end="url(#arrow)"/>
+<rect x="512" y="432" width="171" height="38" rx="18" fill="#e0f8ee"/><text x="597" y="459" text-anchor="middle" font-weight="700" font-size="23" fill="#147a64">Yes → laptop</text>
+<rect x="56" y="524" width="338" height="167" rx="20" fill="#eee7fc" stroke="#9a84cc" stroke-width="3"/><text x="225" y="566" font-size="29" font-weight="700" text-anchor="middle">Not visible</text><text x="225" y="609" font-size="25" text-anchor="middle">Try 2.4 GHz or</text><text x="225" y="644" font-size="25" text-anchor="middle">compatibility mode.</text>
+<rect x="431" y="524" width="332" height="167" rx="20" fill="#dcecff" stroke="#80a9d3" stroke-width="3"/><text x="597" y="566" font-size="29" font-weight="700" text-anchor="middle">Cannot join</text><text x="597" y="609" font-size="25" text-anchor="middle">Forget saved network;</text><text x="597" y="644" font-size="25" text-anchor="middle">check current password.</text>
+<rect x="800" y="524" width="348" height="167" rx="20" fill="#e0f8ee" stroke="#67bfa2" stroke-width="3"/><text x="974" y="566" font-size="29" text-anchor="middle" font-weight="700">No internet</text><text x="974" y="609" font-size="25" text-anchor="middle">Run network troubleshooter;</text><text x="974" y="644" font-size="25" text-anchor="middle">test websites and VPN.</text>
+<text x="600" y="735" font-size="24" text-anchor="middle" fill="#5c687b">One change at a time. Network reset is the last step.</text></g></svg>
