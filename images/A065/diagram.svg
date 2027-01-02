@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="660" viewBox="0 0 1200 660" role="img" aria-label="COUNTIF illustrative example">
+<rect width="1200" height="660" fill="#f8f5ef"/>
+<g font-family="Arial,sans-serif" fill="#1b4050"><text x="47" y="65" font-size="43" font-weight="700">What the rule actually marks</text>
+<rect x="45" y="104" width="650" height="501" rx="18" fill="#fff" stroke="#b7cec9" stroke-width="2"/>
+<rect x="45" y="104" width="650" height="64" rx="18" fill="#176d65"/><rect x="45" y="145" width="650" height="23" fill="#176d65"/>
+<g font-size="23" font-weight="700" fill="#fff"><text x="76" y="145">Cell</text><text x="211" y="145">Reference</text><text x="511" y="145">Count</text></g>
+<g font-size="26">
+<rect x="46" y="168" width="648" height="62" fill="#ffd79a"/><text x="76" y="208">A2</text><text x="211" y="208">INV-101</text><text x="539" y="208">2</text>
+<text x="76" y="270">A3</text><text x="211" y="270">INV-102</text><text x="539" y="270">1</text>
+<rect x="46" y="292" width="648" height="62" fill="#ffd79a"/><text x="76" y="332">A4</text><text x="211" y="332">INV-101</text><text x="539" y="332">2</text>
+<text x="76" y="394">A5</text><text x="211" y="394">INV-103</text><text x="539" y="394">1</text>
+<rect x="46" y="416" width="648" height="62" fill="#eaf0ef"/><text x="76" y="456">A6</text><text x="211" y="456" fill="#6e7d80">empty</text><text x="506" y="456" fill="#6e7d80">blank</text>
+<rect x="46" y="478" width="648" height="62" fill="#ffd79a"/><text x="76" y="518">A7</text><text x="211" y="518">INV-104</text><text x="539" y="518">2</text>
+<rect x="46" y="540" width="648" height="63" fill="#ffd79a"/><text x="76" y="580">A8</text><text x="211" y="580">INV-104</text><text x="539" y="580">2</text>
+</g><path d="M180 168V604M470 168V604M46 230H694M46 292H694M46 354H694M46 416H694M46 478H694M46 540H694" stroke="#cbdad7" stroke-width="2"/>
+<rect x="733" y="108" width="422" height="156" rx="18" fill="#d8ece8"/><text x="760" y="148" font-size="25" font-weight="700">Rule: both tests are true</text><text x="760" y="192" font-size="25">Not empty</text><text x="760" y="231" font-size="25">Count greater than 1</text>
+<rect x="733" y="288" width="422" height="143" rx="18" fill="#ffe1ab"/><text x="765" y="348" font-size="56" font-weight="700" fill="#9b4b0d">4</text><text x="846" y="341" font-size="26" font-weight="700">cells marked</text><text x="846" y="381" font-size="22">2 repeated references</text>
+<rect x="733" y="457" width="422" height="146" rx="18" fill="#edf0eb"/><text x="759" y="501" font-size="25" font-weight="700">Range: A2:A8</text><text x="759" y="542" font-size="24">2 unique entries</text><text x="759" y="578" font-size="24">1 empty cell ignored</text></g>
+</svg>
